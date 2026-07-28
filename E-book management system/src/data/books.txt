@@ -1,0 +1,4 @@
+B103,Head First Java,Kathy Sierra,Programming
+B104,The Alchemist,Paulo Coelho,Fiction
+B101,Atomic Habits,James Clear,General
+B102,Clean Code,Robert Martin,General
