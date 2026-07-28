@@ -1,6 +1,0 @@
-john@gmail.com,12345,John
-alex@gmail.com,password,Alex
-alice@gmail.com,alice123,Alice
-david@gmail.com,david123,david
-test@gmail.com,password123,Test User
-techarts056@gmail.com,123,techarts056@gmail.com

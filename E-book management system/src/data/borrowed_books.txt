@@ -1,3 +1,0 @@
-BR001,B105,Design Patterns,Gang of Four,Programming,john@gmail.com,John,2026-07-16,Not Returned
-BR002,B101,Atomic Habits,James Clear,test@gmail.com,Test User,2026-07-16,2026-07-16,RETURNED
-BR003,B102,Clean Code,Robert Martin,techarts056@gmail.com,techarts056@gmail.com,2026-07-16,2026-07-16,RETURNED
